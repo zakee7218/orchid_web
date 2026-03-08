@@ -1,0 +1,138 @@
+{
+  "menuItems": [
+    {
+      "id": "1",
+      "name": "Chicken Biryani",
+      "description": "Fragrant basmati rice with tender chicken, saffron, and aromatic spices",
+      "price": 1200,
+      "category": "sri-lankan",
+      "image": "http://localhost:5000/uploads/dish-biryani.png",
+      "popular": true,
+      "available": true
+    },
+    {
+      "id": "2",
+      "name": "Grilled Prawns",
+      "description": "Jumbo prawns grilled to perfection with garlic butter and herbs",
+      "price": 1800,
+      "category": "seafood",
+      "image": "http://localhost:5000/uploads/dish-seafood.png",
+      "popular": true,
+      "available": true
+    },
+    {
+      "id": "3",
+      "name": "Vegetable Kottu",
+      "description": "Sri Lankan favorite - chopped roti stir-fried with fresh vegetables and spices",
+      "price": 650,
+      "category": "vegetarian",
+      "image": "http://localhost:5000/uploads/dish-kottu.png",
+      "popular": true,
+      "available": true
+    },
+    {
+      "id": "4",
+      "name": "Chocolate Lava Cake",
+      "description": "Warm chocolate cake with a molten center, served with vanilla ice cream",
+      "price": 450,
+      "category": "desserts",
+      "image": "http://localhost:5000/uploads/dish-dessert.png",
+      "popular": true,
+      "available": true
+    },
+    {
+      "id": "5",
+      "name": "Rice & Curry Platter",
+      "description": "Traditional Sri Lankan meal with steamed rice and 5 authentic curries",
+      "price": 850,
+      "category": "sri-lankan",
+      "image": "http://localhost:5000/uploads/dish-rice-curry.png",
+      "popular": true,
+      "available": true
+    },
+    {
+      "id": "6",
+      "name": "Prawn Tempura",
+      "description": "Crispy golden battered prawns served with soy dipping sauce",
+      "price": 950,
+      "category": "seafood",
+      "image": "http://localhost:5000/uploads/dish-tempura.png",
+      "popular": false,
+      "available": true
+    },
+    {
+      "id": "7",
+      "name": "Fish Ambul Thiyal",
+      "description": "Traditional sour fish curry with tuna, goraka, and aromatic spices",
+      "price": 1200,
+      "category": "seafood",
+      "image": "http://localhost:5000/uploads/dish-fish-curry.png",
+      "popular": false,
+      "available": true
+    },
+    {
+      "id": "8",
+      "name": "Mango Curry",
+      "description": "Sweet and spicy curry with ripe mango chunks in coconut milk",
+      "price": 750,
+      "category": "vegetarian",
+      "image": "http://localhost:5000/uploads/dish-mango-curry.png",
+      "popular": false,
+      "available": true
+    },
+    {
+      "id": "9",
+      "name": "Vegetable Fried Rice",
+      "description": "Colorful mixed vegetables stir-fried with rice and soy sauce",
+      "price": 550,
+      "category": "vegetarian",
+      "image": "http://localhost:5000/uploads/dish-veg-fried-rice.png",
+      "popular": false,
+      "available": true
+    },
+    {
+      "id": "10",
+      "name": "Chocolate Mousse",
+      "description": "Rich and creamy dark chocolate mousse with whipped cream",
+      "price": 450,
+      "category": "desserts",
+      "image": "http://localhost:5000/uploads/dish-mousse.png",
+      "popular": false,
+      "available": true
+    },
+    {
+      "id": "11",
+      "name": "Fresh Lime Juice",
+      "description": "Refreshing lime juice with mint and ice",
+      "price": 200,
+      "category": "beverages",
+      "image": "http://localhost:5000/uploads/dish-lime-juice.png",
+      "popular": false,
+      "available": true
+    },
+    {
+      "id": "12",
+      "name": "Chicken Curry",
+      "description": "Traditional Sri Lankan chicken curry in a clay pot",
+      "price": 950,
+      "category": "sri-lankan",
+      "image": "http://localhost:5000/uploads/dish-curry.png",
+      "popular": true,
+      "available": true
+    }
+  ],
+  "notices": [
+    {
+      "id": "1",
+      "message": "🎉 Special Weekend Offer: 20% off on all seafood dishes!",
+      "type": "offer",
+      "active": true
+    },
+    {
+      "id": "2",
+      "message": "🚚 Free Delivery within 5km of Badulla town",
+      "type": "info",
+      "active": true
+    }
+  ]
+}
